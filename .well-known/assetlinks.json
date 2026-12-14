@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.cjsdudwls1.runaway",
+    "sha256_cert_fingerprints": [
+      "5E:DC:C0:8B:1F:6A:55:B0:C9:1F:84:5A:5E:0D:BF:66:84:C8:00:A0:0F:8D:0B:08:10:CF:5F:90:68:97:88:0E"
+    ]
+  }
+}]
